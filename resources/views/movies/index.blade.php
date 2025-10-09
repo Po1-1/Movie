@@ -52,4 +52,14 @@
             movieDetailModal.querySelector('#movieDetailModalLabel').textContent = title;
         });
     </script>
+
+
+
+
+
+
+
+
+
+
 @endsection
