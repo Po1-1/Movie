@@ -52,39 +52,4 @@
             movieDetailModal.querySelector('#movieDetailModalLabel').textContent = title;
         });
     </script>
-
-
-<div>
-    <div>
-        <div>
-            <div>
-                <div>
-                    <div>
-                        <div>
-                            <img id="modalPoster" src="" alt="Poster Film" class="img-fluid mb-3" style="max-height: 400px; object-fit: cover;">
-                        </div>
-                        <div>
-                            <h5 id="modalMovieTitle"></h5>
-                            <p><strong>Sutradara:</strong> <span id="modalDirector"></span></p>
-                            <p><strong>Tanggal Rilis:</strong> <span id="modalRelease"></span></p>
-                            <p id="modalDescription"></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
 @endsection
