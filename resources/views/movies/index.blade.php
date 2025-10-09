@@ -52,18 +52,4 @@
             movieDetailModal.querySelector('#movieDetailModalLabel').textContent = title;
         });
     </script>
-
-
-
-
-
-<div>
-    <div>
-        <div>
-            <div>
-                <p>nyoba</p>
-            </div>
-        </div>
-    </div>
-</div>
 @endsection
