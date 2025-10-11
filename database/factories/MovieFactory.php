@@ -3,17 +3,15 @@
 namespace Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
+use App\Models\User; // <-- Tambahkan ini
 
 class MovieFactory extends Factory
 {
-    /**
-     * Define the model's default state.
-     *
-     * @return array<string, mixed>
-     */
     public function definition(): array
     {
         return [
+            // Pilih user secara acak untuk dijadikan "pemilik" film
+            'user_id' => User::inRandomOrder()->first()->id,
             'title' => ucwords($this->faker->words(3, true)),
             'director' => $this->faker->name(),
             'release_date' => $this->faker->date(),

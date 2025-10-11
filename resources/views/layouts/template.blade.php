@@ -13,13 +13,13 @@
 </head>
 <body>
 
-    @include('layouts.partials.navbar')
+    @include('layouts.isiTemplate.navbar')
 
     <main class="container my-4">
         @yield('content')
     </main>
 
-    @include('layouts.partials.footer')
+    @include('layouts.isiTemplate.footer')
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     @yield('scripts')
