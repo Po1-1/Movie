@@ -1,0 +1,71 @@
+
+:root {
+    --midnight-blue: #0d1b2a;
+    --gunmetal: #1b263b;
+    --shadow-blue: #415a77;
+    --platinum: #e0e1dd;
+    --gold-accent: #ffc107;
+}
+
+body {
+    padding-top: 70px;
+    background-color: var(--midnight-blue);
+    color: var(--platinum);
+}
+
+
+.btn-primary {
+    --bs-btn-bg: var(--gold-accent);
+    --bs-btn-border-color: var(--gold-accent);
+    --bs-btn-hover-bg: #d39e00;
+    --bs-btn-hover-border-color: #c69500;
+    --bs-btn-color: #000;
+    --bs-btn-hover-color: #000;
+}
+
+.movie-card {
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid var(--gunmetal);
+    background-color: var(--gunmetal);
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 193, 7, 0.15);
+    border-color: var(--gold-accent);
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 193, 7, 0.15);
+    border-color: var(--gold-accent);
+}
+
+
+.pagination .page-link {
+    background-color: var(--gunmetal);
+    color: var(--platinum);
+    border-color: var(--shadow-blue);
+    margin: 0 2px;
+    border-radius: .25rem;
+}
+
+.pagination .page-link:hover {
+    background-color: var(--shadow-blue);
+    color: var(--platinum);
+    border-color: var(--gold-accent);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--gold-accent);
+    border-color: var(--gold-accent);
+    color: var(--midnight-blue);
+}
+
+.pagination .page-item.disabled .page-link {
+    background-color: var(--gunmetal);
+    color: var(--shadow-blue);
+    border-color: var(--shadow-blue);
+    opacity: 0.7;
+}
